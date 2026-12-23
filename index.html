@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biz Vault Inc. | International Commercial Representation in Canada</title>
+  <meta
+    name="description"
+    content="Biz Vault Inc. connects international manufacturers with Canadian buyers through commercial representation, market development, and strategic relationship building."
+  />
+  <link rel="canonical" href="https://bizvault.ca/" />
+
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Organization JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Biz Vault Inc.",
+      "url": "https://bizvault.ca",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "description": "International commercial representation and strategic market development connecting global manufacturers with Canadian markets.",
+      "founder": {
+        "@type": "Person",
+        "name": "Kabita Mukherjee"
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bv-navy: #0B192A;
+      --bv-deep-navy: #071321;
+      --bv-gold: #A99B76;
+      --bv-gold-light: #C7B995;
+      --bv-text-primary: #202630;
+      --bv-text-secondary: #68717B;
+      --bv-bg: #F5F6F7;
+      --bv-white: #FFFFFF;
+      --bv-border: #E3E6E9;
+
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --text-h1: clamp(2.375rem, 4.5vw, 4.25rem);
+      --text-h2: clamp(1.875rem, 3.2vw, 3rem);
+      --text-h3: clamp(1.5rem, 2vw, 1.75rem);
+      --text-body: clamp(1rem, 1.1vw, 1.125rem);
+
+      --container-max: 1200px;
+      --header-height: 80px;
+      --radius: 2px;
+      --ease: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      line-height: 1.65;
+      color: var(--bv-text-primary);
+      background: var(--bv-white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--bv-gold);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--bv-gold);
+      color: var(--bv-navy);
+      padding: 12px 18px;
+      font-weight: 600;
+      z-index: 2000;
+    }
+    .skip-link:focus { left: 16px; top: 16px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--bv-gold);
+      margin: 0 0 12px;
+    }
+    .on-dark .eyebrow { color: var(--bv-gold-light); }
+
+    h1, h2, h3, .brand-wordmark {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0;
+      color: var(--bv-navy);
+    }
+    .on-dark h1, .on-dark h2, .on-dark h3 { color: var(--bv-white); }
+
+    h1 { font-size: var(--text-h1); }
+    h2 { font-size: var(--text-h2); }
+    h3 { font-size: var(--text-h3); }
+
+    p { margin: 0 0 1rem; color: var(--bv-text-secondary); }
+    .on-dark p { color: rgba(255, 255, 255, 0.8); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+    }
+    .btn-gold {
+      background: var(--bv-gold);
+      color: var(--bv-navy);
+      font-weight: 600;
+    }
+    .btn-gold:hover { background: var(--bv-gold-light); }
+
+    .btn-outline-gold {
+      border-color: var(--bv-gold);
+      color: var(--bv-white);
+      background: transparent;
+    }
+    .btn-outline-gold:hover {
+      background: var(--bv-gold);
+      color: var(--bv-navy);
+    }
+
+    .btn-ghost-link {
+      padding: 14px 4px;
+      color: var(--bv-white);
+      border-bottom: 1px solid rgba(199, 185, 149, 0.65);
+      border-radius: 0;
+    }
+    .btn-ghost-link:hover {
+      color: var(--bv-gold-light);
+      border-bottom-color: var(--bv-gold-light);
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: var(--header-height);
+      z-index: 1000;
+      background: transparent;
+      transition: background var(--ease), border-color var(--ease);
+      border-bottom: 1px solid transparent;
+    }
+    .site-header.scrolled {
+      background: var(--bv-deep-navy);
+      border-bottom-color: rgba(169, 155, 118, 0.25);
+    }
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand-wordmark {
+      font-size: 1.35rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--bv-white);
+      text-decoration: none;
+    }
+    .nav-list {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-list a {
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color var(--ease);
+    }
+    .nav-list a:hover { color: var(--bv-gold-light); }
+    .header-cta { padding: 10px 18px; font-size: 0.875rem; }
+
+    .burger {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: var(--bv-white);
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+
+    @media (max-width: 980px) {
+      .nav-list, .header-cta { display: none; }
+      .burger { display: inline-flex; align-items: center; justify-content: center; }
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: var(--header-height) 0 0 0;
+      background: var(--bv-deep-navy);
+      padding: 32px 24px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      color: var(--bv-white);
+      text-decoration: none;
+      font-size: 1.25rem;
+      font-family: var(--font-heading);
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: calc(var(--header-height) + 56px) 0 72px;
+      background:
+        linear-gradient(90deg, rgba(7, 19, 33, 0.94) 0%, rgba(7, 19, 33, 0.78) 58%, rgba(7, 19, 33, 0.52) 100%),
+        url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1800&q=80') center / cover no-repeat;
+    }
+    .hero-copy { max-width: 740px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 28px; }
+    .hero-bar {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(169, 155, 118, 0.35);
+      font-size: 0.875rem;
+      letter-spacing: 0.08em;
+      color: var(--bv-gold-light);
+    }
+
+    /* Sections */
+    section { padding: clamp(4.5rem, 8vw, 7.25rem) 0; }
+    .surface-white { background: var(--bv-white); }
+    .surface-bg { background: var(--bv-bg); }
+    .surface-navy { background: var(--bv-navy); }
+    .surface-deep { background: var(--bv-deep-navy); border-top: 2px solid var(--bv-gold); }
+
+    .section-head { max-width: 720px; margin-bottom: 48px; }
+
+    /* Value pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--bv-border);
+      border-bottom: 1px solid var(--bv-border);
+    }
+    .pillar { padding: 36px 32px; }
+    .pillar + .pillar { border-left: 1px solid var(--bv-border); }
+    .pillar-num { font-size: 0.8125rem; color: var(--bv-gold); font-weight: 600; margin-bottom: 10px; }
+
+    @media (max-width: 820px) {
+      .pillars { grid-template-columns: 1fr; }
+      .pillar + .pillar { border-left: 0; border-top: 1px solid var(--bv-border); }
+    }
+
+    /* Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+    @media (max-width: 1024px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 760px) {
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--bv-white);
+      border: 1px solid var(--bv-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color var(--ease);
+    }
+    .card:hover { border-color: var(--bv-gold); }
+    .card-media { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bv-navy); }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform var(--ease);
+    }
+    .card:hover .card-media img { transform: scale(1.03); }
+    .card-body { padding: 26px; display: flex; flex-direction: column; flex: 1; }
+    .card-index { font-size: 0.75rem; font-weight: 600; color: var(--bv-gold); letter-spacing: 0.12em; margin-bottom: 8px; }
+    .card-link {
+      margin-top: auto;
+      padding-top: 18px;
+      color: var(--bv-navy);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .card:hover .card-link { color: var(--bv-gold); }
+
+    /* Timeline */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+      position: relative;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 18px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: rgba(169, 155, 118, 0.4);
+    }
+    .step { position: relative; padding-top: 44px; }
+    .step-badge {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bv-deep-navy);
+      border: 1px solid var(--bv-gold);
+      color: var(--bv-gold-light);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      display: grid;
+      place-items: center;
+    }
+    @media (max-width: 820px) {
+      .timeline { grid-template-columns: 1fr; padding-left: 24px; }
+      .timeline::before { top: 0; bottom: 0; left: 17px; right: auto; width: 1px; height: auto; }
+      .step { padding-top: 0; padding-left: 36px; }
+    }
+
+    /* Split blocks */
+    .split { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
+    @media (max-width: 860px) { .split { grid-template-columns: 1fr; gap: 32px; } }
+
+    .diff-item { padding: 24px 0; border-bottom: 1px solid var(--bv-border); }
+    .diff-item:first-child { padding-top: 0; }
+
+    .portrait-box {
+      aspect-ratio: 4 / 5;
+      background: var(--bv-bg);
+      border: 1px solid var(--bv-border);
+      overflow: hidden;
+    }
+    .portrait-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Dual-track Enquiry */
+    .tabs { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+    .tab-btn {
+      padding: 12px 20px;
+      border: 1px solid var(--bv-border);
+      background: var(--bv-white);
+      color: var(--bv-navy);
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: var(--radius);
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--bv-navy);
+      color: var(--bv-white);
+      border-color: var(--bv-navy);
+    }
+    .form-panel {
+      background: var(--bv-white);
+      border: 1px solid var(--bv-border);
+      padding: 36px;
+      border-radius: var(--radius);
+    }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .form-full { grid-column: 1 / -1; }
+    @media (max-width: 720px) { .form-grid { grid-template-columns: 1fr; } }
+
+    label { display: block; font-size: 0.875rem; font-weight: 600; color: var(--bv-navy); margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      border: 1px solid var(--bv-border);
+      border-radius: var(--radius);
+      background: var(--bv-white);
+      color: var(--bv-text-primary);
+    }
+    .error-msg { color: #9b1c1c; font-size: 0.8125rem; margin-top: 4px; min-height: 1.1em; }
+    .status-banner {
+      margin-top: 20px;
+      padding: 16px 20px;
+      border-left: 3px solid var(--bv-gold);
+      background: var(--bv-bg);
+      color: var(--bv-navy);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer { color: rgba(255, 255, 255, 0.78); padding: 72px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 36px; margin-bottom: 44px; }
+    @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
+    footer ul { list-style: none; padding: 0; margin: 0; }
+    footer li { margin-bottom: 10px; font-size: 0.9rem; }
+    footer a { color: rgba(255, 255, 255, 0.82); text-decoration: none; }
+    footer a:hover { color: var(--bv-gold-light); }
+    .disclaimer {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 24px 0;
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Section 01: Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand-wordmark" href="#top">BIZ VAULT</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#what-we-offer">What We Offer</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#leadership">About Us</a></li>
+          <li><a href="#insights">Insights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-outline-gold header-cta" href="#contact" data-open-form="manufacturer">Discuss a Partnership</a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile Navigation">
+    <a href="#top">Home</a>
+    <a href="#what-we-offer">What We Offer</a>
+    <a href="#industries">Industries</a>
+    <a href="#leadership">About Us</a>
+    <a href="#insights">Insights</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-gold" href="#contact" data-open-form="manufacturer">Discuss a Partnership</a>
+  </div>
+
+  <main id="main">
+    <!-- Section 02: Hero -->
+    <section class="hero on-dark" id="top">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">INTERNATIONAL COMMERCIAL REPRESENTATION</p>
+          <h1>Connecting Global Manufacturers with Canadian Markets.</h1>
+          <p>
+            Entering a new market requires more than a product. It requires the right commercial relationships,
+            market understanding and consistent engagement.
+          </p>
+          <p>
+            Biz Vault Inc. works with international manufacturers to develop Canadian market opportunities, connect
+            with relevant buyers and build meaningful commercial relationships.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#contact" data-open-form="manufacturer">Discuss Market Entry</a>
+            <a class="btn btn-ghost-link" href="#what-we-offer">Explore Our Capabilities →</a>
+          </div>
+          <div class="hero-bar">Commercial Representation. Strategic Connections. Market Development.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Value Proposition -->
+    <section class="surface-white" id="value">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">VALUE PROPOSITION</p>
+          <h2>Moving Beyond Market Entry. Building Commercial Relationships.</h2>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar-num">01</div>
+            <h3>Market Understanding</h3>
+            <p>Evaluating Canadian buyer expectations, competitive positioning, and commercial fit before committing outreach resources.</p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-num">02</div>
+            <h3>Strategic Connections</h3>
+            <p>Identifying and engaging relevant Canadian commercial and industrial decision-makers aligned with your manufacturing scope.</p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-num">03</div>
+            <h3>Relationship Development</h3>
+            <p>Sustaining disciplined, local commercial dialogue that moves initial introductions toward long-term purchasing relationships.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: What We Offer -->
+    <section class="surface-bg" id="what-we-offer">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">WHAT WE OFFER</p>
+          <h2>Commercial Capabilities That Move Business Forward.</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Executive team reviewing market strategy documents" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-index">01</span>
+              <h3>Canadian Market Development</h3>
+              <p>Structured assessment of Canadian commercial opportunities, target segment prioritization, and market-entry readiness.</p>
+              <a class="card-link" href="#contact" data-open-form="manufacturer">Learn More →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Modern commercial architecture in a financial district" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-index">02</span>
+              <h3>Commercial Representation</h3>
+              <p>Dedicated in-market representation in Canada, providing a consistent and credible commercial presence with prospective buyers.</p>
+              <a class="card-link" href="#contact" data-open-form="manufacturer">Learn More →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=900&q=80" alt="Industrial manufacturing facility floor" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-index">03</span>
+              <h3>Strategic Buyer Connections</h3>
+              <p>Targeted identification, qualification, and introductions to Canadian commercial and industrial procurement teams.</p>
+              <a class="card-link" href="#contact" data-open-form="buyer">Learn More →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Commercial stakeholders in a structured meeting" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-index">04</span>
+              <h3>Ongoing Relationship Development</h3>
+              <p>Consistent follow-through, stakeholder alignment, and account-level communication designed to nurture qualified relationships.</p>
+              <a class="card-link" href="#contact" data-open-form="manufacturer">Learn More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Industries (Editable Placeholders) -->
+    <section class="surface-white" id="industries">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">INDUSTRIES</p>
+          <h2>Focused on Industries. Connected by Opportunity.</h2>
+        </div>
+        <div class="grid-4" id="industriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 06: How We Work -->
+    <section class="surface-navy on-dark" id="how-we-work">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">HOW WE WORK</p>
+          <h2>A Structured Approach to Commercial Market Development.</h2>
+        </div>
+        <div class="timeline">
+          <div class="step">
+            <div class="step-badge">01</div>
+            <h3>Understand</h3>
+            <p>Review product portfolio, manufacturing capacity, commercial goals, and Canadian readiness.</p>
+          </div>
+          <div class="step">
+            <div class="step-badge">02</div>
+            <h3>Identify</h3>
+            <p>Map target buyer profiles, priority industry segments, and relevant Canadian channels.</p>
+          </div>
+          <div class="step">
+            <div class="step-badge">03</div>
+            <h3>Connect</h3>
+            <p>Initiate disciplined outreach and facilitate structured introductions with decision-makers.</p>
+          </div>
+          <div class="step">
+            <div class="step-badge">04</div>
+            <h3>Develop</h3>
+            <p>Maintain ongoing commercial engagement and support progression of qualified opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: Why Biz Vault -->
+    <section class="surface-bg" id="why-biz-vault">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">WHY BIZ VAULT</p>
+          <h2>Commercial Focus. International Perspective. Canadian Market Orientation.</h2>
+        </div>
+        <div>
+          <div class="diff-item">
+            <h3>Pure Commercial Mandate</h3>
+            <p>Focused strictly on representation, buyer access, and market development—not diluted by engineering, certification, or logistics.</p>
+          </div>
+          <div class="diff-item">
+            <h3>Cross-Border Clarity</h3>
+            <p>Bridges commercial communication and expectation gaps between international manufacturers and Canadian buyers.</p>
+          </div>
+          <div class="diff-item">
+            <h3>Relationship-First Execution</h3>
+            <p>Built around consistent, accountable follow-through rather than transactional contact lists.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 08: Leadership -->
+    <section class="surface-white" id="leadership">
+      <div class="container split">
+        <div class="portrait-box">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" alt="Executive portrait placeholder for Kabita Mukherjee" loading="lazy" />
+        </div>
+        <div>
+          <p class="eyebrow">LEADERSHIP</p>
+          <h2>Leadership That Understands Commercial Relationships.</h2>
+          <h3 style="margin-top: 24px;">Kabita Mukherjee</h3>
+          <p><strong>Official Title:</strong> [VERIFY / PLACEHOLDER]</p>
+          <p>[VERIFY / PLACEHOLDER — Verified executive biography covering commercial representation background, international market perspective, and Canadian business focus.]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 09: Insights -->
+    <section class="surface-bg" id="insights">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">INSIGHTS</p>
+          <h2>Perspectives on International Business and Canadian Market Development.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-index">MARKET ENTRY</span>
+              <h3>[VERIFY / PLACEHOLDER — Article Title 01]</h3>
+              <p>Editable editorial summary covering commercial readiness prior to Canadian buyer outreach.</p>
+              <a class="card-link" href="#contact">Read Article →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <span class="card-index">REPRESENTATION</span>
+              <h3>[VERIFY / PLACEHOLDER — Article Title 02]</h3>
+              <p>Editable editorial summary examining why consistent local presence matters in industrial B2B.</p>
+              <a class="card-link" href="#contact">Read Article →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <span class="card-index">BUYER RELATIONS</span>
+              <h3>[VERIFY / PLACEHOLDER — Article Title 03]</h3>
+              <p>Editable editorial summary on structuring long-term procurement conversations across borders.</p>
+              <a class="card-link" href="#contact">Read Article →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Final CTA & Dual-Track Enquiry Forms -->
+    <section class="surface-deep on-dark" id="contact">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 32px;">
+          <p class="eyebrow">PARTNERSHIP ENQUIRY</p>
+          <h2>Let's Explore Your Canadian Market Opportunity.</h2>
+          <p>Select the enquiry track below to initiate a Manufacturer / OEM or Canadian Buyer conversation.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Enquiry Type">
+          <button class="tab-btn" role="tab" id="tabManufacturer" aria-selected="true" aria-controls="panelManufacturer">
+            Form A: Manufacturer / OEM Partnership Enquiry
+          </button>
+          <button class="tab-btn" role="tab" id="tabBuyer" aria-selected="false" aria-controls="panelBuyer">
+            Form B: Canadian Buyer Enquiry
+          </button>
+        </div>
+
+        <!-- Form A -->
+        <form class="form-panel" id="panelManufacturer" role="tabpanel" aria-labelledby="tabManufacturer" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="m_name">Full Name *</label>
+              <input id="m_name" name="fullName" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_email">Business Email *</label>
+              <input id="m_email" name="email" type="email" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_company">Company Name *</label>
+              <input id="m_company" name="company" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_website">Website</label>
+              <input id="m_website" name="website" type="url" placeholder="https://" />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_country">Country *</label>
+              <input id="m_country" name="country" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_role">Business Role *</label>
+              <input id="m_role" name="role" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_industry">Industry *</label>
+              <input id="m_industry" name="industry" type="text" placeholder="[VERIFY / PLACEHOLDER]" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_categories">Product Categories *</label>
+              <input id="m_categories" name="categories" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="m_readiness">Manufacturing Readiness</label>
+              <select id="m_readiness" name="readiness">
+                <option value="">Select readiness</option>
+                <option>Export-ready production</option>
+                <option>Scaling capacity for Canada</option>
+                <option>Early market evaluation</option>
+              </select>
+            </div>
+            <div>
+              <label for="m_experience">Canadian Market Experience</label>
+              <select id="m_experience" name="experience">
+                <option value="">Select experience</option>
+                <option>No prior Canadian sales</option>
+                <option>Occasional / ad-hoc enquiries</option>
+                <option>Existing regional presence</option>
+              </select>
+            </div>
+            <div>
+              <label for="m_buyer">Target Buyer Type</label>
+              <input id="m_buyer" name="targetBuyer" type="text" placeholder="OEMs, distributors, industrial buyers" />
+            </div>
+            <div>
+              <label for="m_timeline">Expected Market Entry Timeline</label>
+              <select id="m_timeline" name="timeline">
+                <option value="">Select timeline</option>
+                <option>0–6 months</option>
+                <option>6–12 months</option>
+                <option>12+ months</option>
+              </select>
+            </div>
+            <div class="form-full">
+              <label for="m_objectives">Partnership Objectives *</label>
+              <textarea id="m_objectives" name="objectives" rows="3" required></textarea>
+              <div class="error-msg"></div>
+            </div>
+            <div class="form-full">
+              <label for="m_notes">Additional Information</label>
+              <textarea id="m_notes" name="notes" rows="2"></textarea>
+            </div>
+            <div class="form-full">
+              <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;">
+                <input type="checkbox" name="marketingConsent" style="width:auto;margin-top:4px;" />
+                <span>Optional: Send me occasional commercial market updates (unchecked by default). Review our <a href="#privacy" style="color:var(--bv-gold-light);text-decoration:underline;">Privacy Policy</a>.</span>
+              </label>
+            </div>
+            <div class="form-full">
+              <button class="btn btn-gold" type="submit">Start a Partnership Enquiry</button>
+            </div>
+          </div>
+          <div class="status-banner" role="status" aria-live="polite" hidden></div>
+        </form>
+
+        <!-- Form B -->
+        <form class="form-panel" id="panelBuyer" role="tabpanel" aria-labelledby="tabBuyer" hidden novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="b_name">Full Name *</label>
+              <input id="b_name" name="fullName" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_email">Business Email *</label>
+              <input id="b_email" name="email" type="email" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_company">Company *</label>
+              <input id="b_company" name="company" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_website">Website</label>
+              <input id="b_website" name="website" type="url" placeholder="https://" />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_province">Country / Province *</label>
+              <input id="b_province" name="province" type="text" placeholder="e.g., Canada — Ontario" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_industry">Industry *</label>
+              <input id="b_industry" name="industry" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_role">Procurement Role *</label>
+              <input id="b_role" name="role" type="text" required />
+              <div class="error-msg"></div>
+            </div>
+            <div>
+              <label for="b_timeline">Purchasing Timeline</label>
+              <select id="b_timeline" name="timeline">
+                <option value="">Select timeline</option>
+                <option>Immediate / Q1–Q2</option>
+                <option>6–12 months</option>
+                <option>Supplier qualification / RFP cycle</option>
+              </select>
+            </div>
+            <div class="form-full">
+              <label for="b_reqs">Product Requirements *</label>
+              <textarea id="b_reqs" name="requirements" rows="3" required></textarea>
+              <div class="error-msg"></div>
+            </div>
+            <div class="form-full">
+              <label for="b_notes">Additional Information</label>
+              <textarea id="b_notes" name="notes" rows="2"></textarea>
+            </div>
+            <div class="form-full">
+              <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;">
+                <input type="checkbox" name="marketingConsent" style="width:auto;margin-top:4px;" />
+                <span>Optional: Send me occasional commercial market updates (unchecked by default). Review our <a href="#privacy" style="color:var(--bv-gold-light);text-decoration:underline;">Privacy Policy</a>.</span>
+              </label>
+            </div>
+            <div class="form-full">
+              <button class="btn btn-gold" type="submit">Submit Buyer Enquiry</button>
+            </div>
+          </div>
+          <div class="status-banner" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 11: Footer -->
+  <footer class="surface-navy">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-wordmark" href="#top">BIZ VAULT</a>
+          <p style="margin-top:14px;">Connecting global manufacturers with Canadian markets through commercial representation, strategic connections, and market development.</p>
+        </div>
+        <div>
+          <p class="eyebrow">Navigation</p>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#what-we-offer">What We Offer</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#leadership">About Us</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <ul>
+            <li><a href="#what-we-offer">Canadian Market Development</a></li>
+            <li><a href="#what-we-offer">Commercial Representation</a></li>
+            <li><a href="#what-we-offer">Strategic Buyer Connections</a></li>
+            <li><a href="#what-we-offer">Relationship Development</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Contact</p>
+          <ul>
+            <li>Ontario, Canada</li>
+            <li>Email: [VERIFY / PLACEHOLDER]</li>
+            <li>Phone: [VERIFY / PLACEHOLDER]</li>
+            <li>LinkedIn: [VERIFY / PLACEHOLDER]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer" id="privacy">
+        <strong>Commercial Scope Disclaimer:</strong> Biz Vault Inc. provides commercial representation and strategic
+        market development services within agreed engagement scopes. It does not automatically provide manufacturing,
+        product engineering, technical validation, regulatory certification, freight and logistics, warehousing, product
+        filment, or product warranties. These responsibilities remain with the relevant manufacturer or contracted
+        provider unless expressly agreed otherwise in writing.
+      </div>
+
+      <div class="footer-bottom" id="terms">
+        <span>© 2026 Biz Vault Inc. All rights reserved.</span>
+        <div>
+          <a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Editable placeholder industries until supplied by client
+    const INDUSTRIES = [
+      {
+        title: "[VERIFY / PLACEHOLDER — Industry 01]",
+        desc: "Editable commercial sector overview for Canadian buyer alignment.",
+        img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        title: "[VERIFY / PLACEHOLDER — Industry 02]",
+        desc: "Editable commercial sector overview for Canadian buyer alignment.",
+        img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        title: "[VERIFY / PLACEHOLDER — Industry 03]",
+        desc: "Editable commercial sector overview for Canadian buyer alignment.",
+        img: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        title: "[VERIFY / PLACEHOLDER — Industry 04]",
+        desc: "Editable commercial sector overview for Canadian buyer alignment.",
+        img: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80"
+      }
+    ];
+
+    const industriesGrid = document.getElementById("industriesGrid");
+    industriesGrid.innerHTML = INDUSTRIES.map((item, idx) => `
+      <article class="card">
+        <div class="card-media">
+          <img src="${item.img}" alt="${item.title}" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <span class="card-index">SECTOR 0${idx + 1}</span>
+          <h3>${item.title}</h3>
+          <p>${item.desc}</p>
+          <a class="card-link" href="#contact" data-open-form="manufacturer">Explore Industry →</a>
+        </div>
+      </article>
+    `).join("");
+
+    // Sticky scroll-reactive header
+    const header = document.getElementById("siteHeader");
+    const syncHeader = () => header.classList.toggle("scrolled", window.scrollY > 60);
+    window.addEventListener("scroll", syncHeader, { passive: true });
+    syncHeader();
+
+    // Mobile drawer
+    const burgerBtn = document.getElementById("burgerBtn");
+    const drawer = document.getElementById("mobileDrawer");
+    burgerBtn.addEventListener("click", () => {
+      const open = drawer.classList.toggle("open");
+      burgerBtn.setAttribute("aria-expanded", String(open));
+    });
+    drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      drawer.classList.remove("open");
+      burgerBtn.setAttribute("aria-expanded", "false");
+    }));
+
+    // Dual-track form tabs
+    const tabM = document.getElementById("tabManufacturer");
+    const tabB = document.getElementById("tabBuyer");
+    const panelM = document.getElementById("panelManufacturer");
+    const panelB = document.getElementById("panelBuyer");
+
+    function activateTab(mode) {
+      const isBuyer = mode === "buyer";
+      tabM.setAttribute("aria-selected", String(!isBuyer));
+      tabB.setAttribute("aria-selected", String(isBuyer));
+      panelM.hidden = isBuyer;
+      panelB.hidden = !isBuyer;
+    }
+
+    tabM.addEventListener("click", () => activateTab("manufacturer"));
+    tabB.addEventListener("click", () => activateTab("buyer"));
+
+    document.querySelectorAll("[data-open-form]").forEach(link => {
+      link.addEventListener("click", () => activateTab(link.dataset.openForm));
+    });
+
+    // Accessible client-side validation
+    [panelM, panelB].forEach(form => {
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        let valid = true;
+        form.querySelectorAll("[required]").forEach(field => {
+          const err = field.parentElement.querySelector(".error-msg");
+          const empty = !field.value.trim();
+          const badEmail = field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+          if (empty || badEmail) {
+            valid = false;
+            field.setAttribute("aria-invalid", "true");
+            if (err) err.textContent = badEmail ? "Please enter a valid business email." : "This field is required.";
+          } else {
+            field.removeAttribute("aria-invalid");
+            if (err) err.textContent = "";
+          }
+        });
+
+        const banner = form.querySelector(".status-banner");
+        banner.hidden = false;
+        if (!valid) {
+          banner.textContent = "Please review the highlighted fields before submitting.";
+          return;
+        }
+        banner.textContent = "Enquiry prepared locally. Connect this form handler to Fluent Forms / your CRM endpoint for live email delivery.";
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
